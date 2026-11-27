@@ -1,0 +1,193 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Tahoma, Arial, sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+    line-height: 1.9;
+    transition: background-color 0.3s;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.hero {
+    background-color: #5b4145;
+    color: white;
+    padding: 55px 0 35px;
+    text-align: center;
+}
+
+.eyebrow {
+    color: #f2c9c4;
+    margin: 0 0 10px;
+    font-size: 15px;
+}
+
+h1 {
+    font-size: 32px;
+    line-height: 1.5;
+    margin: 0 auto 12px;
+}
+
+.subtitle {
+    color: #f3dddd;
+    font-size: 18px;
+    margin: 0 0 22px;
+}
+
+.student-info {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px 28px;
+    margin: 18px 0 24px;
+}
+
+.actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+button {
+    background-color: #b65f58;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 11px 22px;
+    margin-top: 8px;
+    font-size: 15px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #984a45;
+}
+
+button.secondary {
+    background-color: #367b83;
+}
+
+button.secondary:hover {
+    background-color: #28636a;
+}
+
+.welcome {
+    min-height: 28px;
+    margin: 12px 0 0;
+    color: #fff1c9;
+    font-weight: bold;
+}
+
+.content {
+    padding-top: 30px;
+    padding-bottom: 35px;
+}
+
+.card {
+    background-color: white;
+    margin: 0 0 22px;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    border-right: 5px solid #a65d58;
+}
+
+h2 {
+    color: #8d4547;
+    font-size: 23px;
+    margin: 0 0 14px;
+}
+
+h3 {
+    color: #367b83;
+    font-size: 18px;
+    margin: 20px 0 8px;
+}
+
+p {
+    margin: 0 0 12px;
+    text-align: justify;
+}
+
+.numbered-list {
+    padding-right: 25px;
+    margin-bottom: 0;
+}
+
+.numbered-list li {
+    margin-bottom: 12px;
+}
+
+pre {
+    background-color: #282c34;
+    color: #f5f5f5;
+    padding: 18px;
+    border-radius: 8px;
+    overflow-x: auto;
+    text-align: left;
+    line-height: 1.6;
+}
+
+code {
+    font-family: Consolas, monospace;
+    font-size: 15px;
+}
+
+.references ul {
+    margin-bottom: 0;
+    padding-right: 22px;
+}
+
+a {
+    color: #26727b;
+    overflow-wrap: anywhere;
+}
+
+a:hover {
+    color: #984a45;
+}
+
+footer {
+    background-color: #5b4145;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    font-size: 14px;
+}
+
+footer p {
+    text-align: center;
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    .container {
+        width: 92%;
+    }
+
+    .hero {
+        padding: 38px 0 28px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .card {
+        padding: 20px 17px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+}
